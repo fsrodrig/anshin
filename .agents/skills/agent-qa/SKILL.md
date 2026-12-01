@@ -1,7 +1,7 @@
 ---
 name: agent-qa
 description: "QA one Anshin change on an Android emulator: a planner maps the issue and the design to device scenarios, one runner observes them in the installed release app against a synthetic QA Agent, and the run returns structured results plus a public-safe `## QA` section. Falls back to a plan with INCONCLUSIVE when no device run is possible. Use when the user or a pipeline asks to QA, smoke-test or gather device evidence for a change or PR, or names this skill."
-argument-hint: "[pr-number] [--no-post] [--claude|--codex]"
+argument-hint: "[pr-number] [--no-post] [--claude|--codex|--gemini]"
 ---
 
 # Agent QA
@@ -19,7 +19,7 @@ Before dispatch, read the shared subagent mapper: the one the installed `full-st
 | Planner | `Bx` |
 | Runner | `Bm` |
 
-`--claude` or `--codex` selects the workers' provider. A model or effort the user or the calling brief names for a role wins over this table for that role, for the whole invocation (for example "Codex Sol xhigh for planner and runner"). Pass the resolved route in each brief; a worker does its role itself and dispatches nobody.
+A provider flag the mapper defines (`--claude`, `--codex`, `--gemini`) selects the workers' provider. A model or effort the user or the calling brief names for a role wins over this table for that role, for the whole invocation (for example "Codex Sol xhigh for planner and runner"). Pass the resolved route in each brief; a worker does its role itself and dispatches nobody.
 
 ## Rules
 
