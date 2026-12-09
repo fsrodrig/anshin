@@ -2,7 +2,7 @@ module github.com/fsrodrig/anshin/agent
 
 go 1.27.4
 
-require golang.org/x/sys v0.50.0
+require golang.org/x/sys v0.51.0
 
 require (
 	github.com/BurntSushi/toml v1.4.1-0.20240526193622-a339e1f7089c // indirect
