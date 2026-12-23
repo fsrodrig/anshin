@@ -1,2 +1,2 @@
 # Never built. scripts/aur-test-install.sh runs this image; the pin lives here so Dependabot keeps it current.
-FROM archlinux:base-devel-20261101.0.620205@sha256:2de80105abb49f813a85393c6758a4334deb6bcec4a2411bd2f059c0bee6ee4c
+FROM archlinux:base-devel-20261213.0.638843@sha256:77c25013573c376b92eb96021aa0e2920d7430c0cb81c44dcfe98838d4b05b4a
